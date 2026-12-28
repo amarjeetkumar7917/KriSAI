@@ -1,0 +1,11 @@
+{
+  "appId": "in.sehatx.app",
+  "appName": "SehatX",
+  "webDir": "www",
+  "android": {
+    "backgroundColor": "#09090b"
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}
